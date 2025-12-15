@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background:linear-gradient(135deg,
+    #f08a5d 0%,
+    #e6765a 35%,
+    #c86b6b 65%,
+    #9b5c7a 100%
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.navbar {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.nav-links span {
+  margin: 0 15px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.nav-links .active {
+  border-bottom: 2px solid white;
+}
+
+.card {
+  width: 380px;
+  padding: 30px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.18);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 25px 45px rgba(0,0,0,0.3);
+  color: white;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.input-box {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.input-box i {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #eee;
+}
+
+.input-box i.fa-user,
+.input-box i.fa-envelope,
+.input-box i.fa-id-badge,
+.input-box i.fa-phone,
+.input-box i.fa-lock {
+  left: 14px;
+}
+
+.eye {
+  right: 15px;
+  cursor: pointer;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 44px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.25);
+  color: white;
+}
+
+.input-box input::placeholder {
+  color: #ddd;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #5f2c82;
+  font-weight: bold;
+  cursor: pointer;
+}
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.forgot {
+  color: #ffd6ff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.switch {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.switch span {
+  color: #ffd6ff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+
+
+
+
+
+
+
+
+
+

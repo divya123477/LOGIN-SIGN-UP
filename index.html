@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login & Register</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div class="navbar">
+  <div class="logo">ShopEasy</div>
+  <div class="nav-links">
+    <span class="active">Home</span>
+    <span>Shop</span>
+    <span>Categories</span>
+    <span>Orders</span>
+  </div>
+</div>
+
+<div class="card">
+  <div id="loginBox">
+    <h2>Login</h2>
+
+    <div class="input-box">
+      <i class="fa fa-user"></i>
+      <input type="text" id="loginUser" placeholder="Username or Email">
+    </div>
+
+    <div class="input-box">
+      <i class="fa fa-lock"></i>
+      <input type="password" id="loginPass" placeholder="Password">
+      <i class="fa fa-eye eye" onclick="toggleLoginPassword()"></i>
+    </div>
+    <div class="options">
+      <label>
+        <input type="checkbox" id="rememberMe"> Remember me
+      </label>
+      <span class="forgot" onclick="forgotPassword()">Forgot password?</span>
+    </div>
+
+    <button onclick="login()">Login</button>
+
+    <p class="switch">
+      Don’t have an account?
+      <span onclick="showSignup()">Register</span>
+    </p>
+  </div>
+  <div id="signupBox" class="hidden">
+    <h2>Register</h2>
+
+    <div class="input-box">
+      <i class="fa fa-user"></i>
+      <input type="text" id="name" placeholder="Full Name">
+    </div>
+
+    <div class="input-box">
+      <i class="fa fa-envelope"></i>
+      <input type="email" id="email" placeholder="Email">
+    </div>
+
+    <div class="input-box">
+      <i class="fa fa-id-badge"></i>
+      <input type="text" id="username" placeholder="Username">
+    </div>
+
+    <div class="input-box">
+      <i class="fa fa-phone"></i>
+      <input type="text" id="phone" placeholder="Mobile Number">
+    </div>
+
+    <div class="input-box">
+      <i class="fa fa-lock"></i>
+      <input type="password" id="password" placeholder="Password">
+      <i class="fa fa-eye eye" onclick="toggleSignupPassword()"></i>
+    </div>
+
+    <div class="input-box">
+      <i class="fa fa-lock"></i>
+      <input type="password" id="confirm" placeholder="Confirm Password">
+      <i class="fa fa-eye eye" onclick="toggleConfirmPassword()"></i>
+    </div>
+
+    <button onclick="signup()">Create Account</button>
+
+    <p class="switch">
+      Already have an account?
+      <span onclick="showLogin()">Login</span>
+    </p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
